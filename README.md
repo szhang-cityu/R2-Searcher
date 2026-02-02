@@ -44,9 +44,7 @@ gzip -d $save_path/wiki-18.jsonl.gz
 Process the single-hop QA and multi-hop QA datasets into parquet.
 ```bash
 bash scripts/data_process/data_process_multihop.sh
-bash scripts/data_process/data_process_single.sh
 ```
-The training and test set of web-agent QA will be released soon.
 
 ### RL Training
 
