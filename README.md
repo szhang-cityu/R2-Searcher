@@ -54,7 +54,7 @@ conda activate retriever
 bash retrieval_launch.sh
 ```
 Then you can start training by using:
-```
+```bash
 bash train.sh
 ```
 
