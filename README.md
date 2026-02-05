@@ -24,9 +24,7 @@ conda create -n retriever python=3.10.13
 conda activate retriever
 pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0  
 pip install transformers datasets pyserini
-# install the gpu version faiss to guarantee efficient RL rollout
 pip install faiss-gpu==1.7.3
-# API function
 pip install uvicorn fastapi
 ```
 
