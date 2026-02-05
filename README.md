@@ -53,7 +53,15 @@ Launch a local retrieval server for single-hop QA and multi-hop QA,
 conda activate retriever
 bash retrieval_launch.sh
 ```
-Then you can start training by using:
+Then you can start SFT training by using:
+```bash
+bash train_lora.sh
+```
+Then you should merge the fine-tuned model for further RL training:
+```bash
+bash merge_lora.sh
+```
+And finally you can start RL training:
 ```bash
 bash train.sh
 ```
