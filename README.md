@@ -53,11 +53,11 @@ bash retrieval_launch.sh
 ```
 Then you can start SFT training by using:
 ```bash
-bash train_lora.sh
+bash sft/train_lora.sh
 ```
-Then you should merge the fine-tuned model for further RL training:
+The training data is also included in the sft file. Then you should merge the fine-tuned model for further RL training:
 ```bash
-bash merge_lora.sh
+bash sft/merge_lora.sh
 ```
 And finally you can start RL training:
 ```bash
