@@ -24,8 +24,8 @@ import asyncio
 
 from .tree_node import TreeNode, DEBUG, dprint
 
-API_SECRET_KEY = "sk-zk22528c689c68abb04cbfaf2ec6373a09868bbdef5a073b"
-BASE_URL = "https://api.zhizengzeng.com/v1"
+API_SECRET_KEY = ""
+BASE_URL = ""
 
 os.environ["OPENAI_API_KEY"] = API_SECRET_KEY
 os.environ["OPENAI_API_BASE"] = BASE_URL
